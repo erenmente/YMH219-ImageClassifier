@@ -42,7 +42,7 @@ içine gömülür).
 | Görüntü sayısı | 180 (kategori başına 45), uzun kenar 320 px'e küçültüldü |
 | Eğitim / test ayrımı | %80 / %20 (138 eğitim, 42 test) |
 | Test doğruluğu | **%85,7** (log-loss 0,55) |
-| Eğitim ortamı | Yalnızca **CPU** (GPU kullanılmadı), eğitim süresi ≈ 3-10 saniye |
+| Eğitim ortamı | Yalnızca **CPU** (GPU kullanılmadı); macOS'ta ≈ 3 sn, Windows 11 sanal makinede ≈ 8 sn |
 | Ek test görüntüleri | `samples/` – eğitimde kullanılmayan 20 fotoğraf (kategori başına 5) |
 
 ## Kurulum ve Çalıştırma
@@ -115,6 +115,13 @@ dotnet run --project ImageClassifier
 **Klasördeki görüntülerin toplu tahmini:**
 
 ![Toplu tahmin](docs/screenshots/toplu_tahmin.png)
+
+**Uygulama içinden model eğitimi** (eğitim sonunda gösterilen rapor):
+
+![Model eğitimi](docs/screenshots/egitim.png)
+
+> Ekran görüntüleri Windows 11 (ARM64, VMware Fusion sanal makinesi) üzerinde, uygulamanın x64 emülasyonu
+> ile çalıştırılmasıyla alınmıştır.
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
