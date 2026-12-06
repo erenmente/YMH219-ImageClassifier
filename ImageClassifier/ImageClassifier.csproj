@@ -30,4 +30,14 @@
     <PackageReference Include="Microsoft.ML.OnnxTransformer" Version="6.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Önceden eğitilmiş MobileNetV2 (özellik çıkarıcı) ve eğitilmiş ML.NET modeli derleme çıktısına kopyalanır -->
+    <None Update="Assets\mobilenetv2-7.onnx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Assets\model.zip">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
